@@ -1,0 +1,7 @@
+Bot: Good morning! How can I help you today?
+You: hi
+Bot: Hi there! What can I do for you?
+You: hello
+Bot: Hey! How can I assist you?
+You: how are you
+Bot: Doing well, thanks for asking!
